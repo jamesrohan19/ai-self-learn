@@ -1,0 +1,11 @@
+.venv/
+.env
+.env.local
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+*.log
+node_modules/
+.ipynb_checkpoints/
